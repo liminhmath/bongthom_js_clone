@@ -1,0 +1,458 @@
+
+/* ================================================
+            CSS Style of Bong Thom
+   ================================================ */
+table {
+    width: 83%;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+td{
+    font-family: Arial;
+}
+.header-table {
+    width: 100%;
+    background-color: white;
+}
+
+.inner-table {
+    width: 100%;
+}
+.logo-section {
+    width: 46%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 90px;
+    height: 108px;
+}
+
+.title {
+    margin-top: 20px;
+}
+
+.title-main {
+    font-size: 48px;
+    color: #006666;
+    font-family: Arial black, sans-serif;
+}
+
+.title-sub {
+    font-size: 48px;
+    color: #003399;
+    font-family: "Arial Narrow", sans-serif;
+    margin-left: 10px;
+}
+
+.subtitle {
+    text-align: right;
+    font-size: 16px;
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    font-weight: bold;
+    color: black;
+    white-space: nowrap;
+}
+
+.language-bar {
+    font-size: 12px;
+    background-color: #E0E8F8;
+    
+}
+
+.lang-left {
+    vertical-align: top;
+}
+
+.lang-left a {
+    text-decoration: none;
+    color: #003399;
+    vertical-align: top;
+}
+a:hover {
+    background-color:#ffd6d6;
+}
+
+.lang-right img {
+    padding-top: 10px;
+    vertical-align: bottom;
+}
+.Login_data{
+    width:20%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    background-color: #E0E8F8;
+    border-right: 2px solid #fff; 
+}
+
+.Job{
+    width:20%;
+    background-color:#FDE9E9;
+    border-right: 2px solid #fff;
+}
+.Job:hover{
+    background-color: #ffd6d6;
+}
+.Job-data{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.Job a{
+    padding-left: 8px;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #000;
+    font-weight: bold;
+}   
+.job-search{
+    width:20%;
+    background-color:#FDE9E9;
+    border-right: 2px solid #fff;
+    
+}
+.job-search:hover{
+    background-color: #ffd6d6;
+}
+.job-search-data{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.job-search-data a{
+    padding-left: 8px;
+    text-decoration: none;
+    font-family: Arial;
+    font-size: 10px;
+    color: #000;
+    font-weight: bold;
+}
+.Classified-List{
+    width:20%;
+    background-color:#FDE9E9;
+    border-right: 2px solid #fff;
+}
+.Classified-List:hover{
+    background-color: #ffd6d6;
+}
+
+.Classified-List-data{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.Classified-List-data a{
+    padding-left: 8px;
+    text-decoration: none;
+    font-family: Arial;
+    font-size: 10px;
+    color: #000;
+    font-weight: bold;
+}
+.Classified-search{
+    width:20%;
+    background-color:#FDE9E9;
+    border-right: 2px solid #fff;
+}
+.Classified-search:hover{
+    background-color: #ffd6d6;
+}
+.Classified-search-data{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+.Classified-search-data a{
+    padding-left: 8px;
+    text-decoration: none;
+    font-family: Arial;
+    font-size: 10px;
+    color: #000;
+    font-weight: bold;
+}
+.main-table{
+    width: 100%;
+    padding-top: 5px;
+
+}
+.Quick-Links{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #800000;
+    background-color: #E0E8F8;
+    text-align: center;
+    border-bottom: 2px solid #fff;
+    font-weight: bold;
+    padding: 2px;
+}
+
+.BongThom-ID{
+    padding: 5px 5px 5px 20px; 
+    font-size: 10px; 
+    border-bottom: 1px solid #fff; 
+    background-color: #FDE9E9;
+}
+.bongthom-submit{
+    margin-left: 2px;
+    border: 1px solid black;
+    color: green;
+    text-align: center;
+    padding: 0;
+    width: 10px;
+    height: 17px;
+}
+
+/* Data table */
+.data-table{
+    font-size: 10px;
+    background-color: #FDE9E9;
+    padding: 1px 2px; 
+    font-weight: bold; 
+    border-bottom: 2px solid #fff;
+}
+.data-table a{
+    color: black;
+    text-decoration: none;
+}
+#data-table{
+    font-size: 10px;
+    background-color: #FDE9E9;
+    padding: 1px 2px; 
+    font-weight: bold; 
+    border-bottom: 2px solid #fff;
+}
+#data-table a{
+    color: black;
+    text-decoration: none;
+}
+
+.facebook{
+    background-color: #FDE9E9;
+    padding: 3px;
+}
+.facebook-data{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.facebook-data a{
+    color: blue;
+    font-size: 12px;
+    text-decoration: underline;
+    line-height: 1.4;
+    font-weight: bold;
+}
+
+.Job-Quick-Lists{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #800000;
+    background-color: #E0E8F8;
+    text-align: center;
+    border-bottom: 2px solid #fff;
+    font-weight: bold;
+    padding: 2px;
+}
+
+/* Special-schedule */
+.special-schedule{
+    background-color: #E0E8F8;
+    padding: 1px 2px;
+    text-align: center; 
+    color:#000080;
+    font-family: Arial;
+    font-size: 10px;
+    border-bottom: 2px solid #fff;
+}
+.data-table2{
+    font-size: 10px;
+    background-color: #FDE9E9;
+    padding: 1px 2px; 
+    border-bottom: 2px solid #fff;
+}
+.data-table2 a{
+    color: #000000;
+    text-decoration: none;
+}
+#special-schedule{
+    font-size: 10px;
+    background-color: #FDE9E9;
+    padding: 1px 2px; 
+    border-bottom: 2px solid #fff;
+}
+#special-schedule a{
+    color: #000000;
+    text-decoration: none;
+}
+#organization-type{
+    font-size: 10px;
+    background-color: #FDE9E9;
+    padding: 1px 2px; 
+    border-bottom: 2px solid #fff;
+}
+#organization-type{
+    color: #000000;
+    text-decoration: none;
+}
+/* Organization Type */
+.organization-type{
+    background-color: #E0E8F8;
+    padding: 1px 2px;
+    text-align: center; 
+    color:#000080;
+    font-family: Arial;
+    font-size: 10px;
+    border-bottom: 2px solid #fff;
+}
+.other-announcements{
+    background-color: #E0E8F8;
+    padding: 1px 2px;
+    text-align: center; 
+    color:#000080;
+    font-family: Arial;
+    font-size: 10px;
+    font-weight: bold;
+    border-bottom: 2px solid #fff;
+}
+.other-services{
+    font-family: Arial;
+    font-size: 16px;
+    color: #800000;
+    background-color: #E0E8F8;
+    text-align: center;
+    border-bottom: 2px solid #fff;
+    font-weight: bold;
+    padding: 2px;
+    border-bottom: 2px solid #fff;
+}
+.data-table3{
+    font-size: 10px;
+    font-family: Arial;
+    font-weight: bold;
+    background-color: #FDE9E9;
+    padding: 5px 5px; 
+    border-bottom: 2px solid #fff;
+}
+
+.data-table3 a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.bongthom{
+    text-align: center;
+    background-color: #FDE9E9;
+}
+.RSS-Files{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    color: #800000;
+    background-color: #E0E8F8;
+    text-align: center;
+    border-bottom: 2px solid #fff;
+    font-weight: bold;
+    padding: 2px;
+    border-bottom: 2px solid #fff;
+}
+.feed-icon{
+   font-size: 10px;
+    background-color: #FDE9E9;
+    padding: 1px 2px; 
+    border-bottom: 2px solid #fff; 
+}
+.feed-icon-data a {
+    color: blue;
+    font-size: 10px;
+    text-decoration: underline;
+    line-height: 1.4;
+}
+.click-here{
+    display: flex;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    background-color:#FDE9E9;
+    text-align: center;
+    border-bottom: 2px solid #fff;
+    font-weight: bold;
+    color: #000;
+}
+.click-here a{
+     font-weight: bolder;
+     font-family: Arial, Helvetica, sans-serif;
+     text-align: center;
+     font-size: 10px;
+     color: blue
+} 
+.Quick-View-Latest-Jobs{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #800000;
+    background-color: #E0E8F8;
+    text-align: center;
+    padding: 2px;
+    font-weight: bold;
+}
+.Search-Job-Title{
+    background-color:#FDE9E9;
+    padding: 0px 5px 0px 30px; 
+    font-size: 10px; 
+    text-align: center;
+}
+.job-table{
+     background-color: #EFF7F8;
+     font-family: Arial;
+}
+.job-data a{
+    color: #0000FF;
+    text-decoration: underline;
+    font-size: 10px;
+    font-weight: bolder;
+}
+.job-data span{
+    font-style: italic;
+    font-size: 10px;
+}
+.job-data p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    color: #800000;
+    text-align: center;
+    padding: 2px;
+    font-weight: bold;
+}
+.Search-data{
+    font-family: Arial;
+    background-color:#F3E8FF;
+}
+.Search-data a{
+     color: #0000FF;
+    text-decoration: underline;
+    font-size: 10px;
+    font-weight: bolder;
+}
+.Search-data span{
+     font-style: italic;
+    font-size: 10px;
+}
+.Search-data p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+    color: #800000;
+    text-align: center;
+    padding: 2px;
+    font-weight: bold;
+}
+footer a{
+    font-family: Papyrus, Arial, sans-serif;
+    text-decoration: underline;
+    font-size: 10px;
+    color: rgb(97, 97, 242);
+   
+}

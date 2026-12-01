@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="km">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bong Thom</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!--conten table -->
+  <table>
+    <tr>
+      <td class="header-table">
+        <table class="inner-table">
+          <tr>
+            <td class="logo-section">
+              <span class="logo">
+                <img src="./images/BTDCLogo1.png" alt="logo">
+              </span>
+
+              <div class="title">
+                <span class="title-main">Bong Thom</span>
+                <span class="title-sub">Dot Com</span>
+
+                <p class="subtitle">
+                  Jobs, classifieds and other services for Cambodia
+                </p>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="language-bar">
+        <span class="lang-left">
+          <img src="images/khmer.png" alt="Khmer">
+          <a href="#">ខ្មែរ</a> </span>&nbsp;
+
+        <span class="lang-right">
+          <img src="images/text_khmer.png" alt="Text Khmer">
+        </span>
+      </td>
+    </tr>
+    <tr>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>
+        <table style="width: 100%">
+          <tr>
+            <!-- Login -->
+            <td class="Login_data">
+              <table style="width: 100%">
+                <tr>
+                  <td>
+                    <a href="#" style="font-size: 10px; color: blue">
+                      <img src="images/secure.png" alt="logo secure" style="vertical-align: middle; margin-right: 5px">
+                      Member Login
+                    </a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <a href="#" style="font-size: 10px; color: blue">
+                      <img src="images/secure.png" alt="logo secure" style="vertical-align: middle; margin-right: 5px">
+                      Sign Up
+                    </a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>
+                    <a href="#" style="font-size: 10px">
+                      <img src="images/secure.png" alt="logo secure" style="vertical-align: middle; margin-right: 5px">
+                      Employee Login
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <!-- //Login -->
+
+            <td class="Job">
+              <div class="Job-data">
+                <img src="images/Jobs.png" alt="job">
+                <a href="#">Job<br>list</a>
+              </div>
+            </td>
+            <td class="job-search">
+              <div class="job-search-data">
+                <img src="images/Jobs_search.png" alt="job search">
+                <a href="#">Job<br>Search</a>
+              </div>
+            </td>
+            <td class="Classified-List">
+              <div class="Classified-List-data">
+                <img src="images/Class.png" alt="Classified-List">
+                <a href="#">Classified<br>list</a>
+              </div>
+            </td>
+            <td class="Classified-search">
+              <div class="Classified-search-data">
+                <img src="images/Class_Search.png" alt="Classified search">
+                <a href="#">Classified<br>Search</a>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <!-- main table -->
+      <td class="main-table">
+        <table style="width: 100%">
+          <tr>
+            <!-- letf bar -->
+            <td style="width: 20%; padding-right: 5px; vertical-align: top">
+              <table style="width: 100%;">
+                <tr>
+                  <td><img src="images/secure.png" alt="logo secure"></td>
+                </tr>
+                <tr>
+                  <td class="Quick-Links">Quick Links</td>
+                </tr>
+                <tr>
+                  <td class="BongThom-ID">
+                    <form action="#" method="get" style="display:inline;">
+                      <span style="font-weight: bold">BongThom-ID:</span>
+                      <input type="text" name="bongthom_id" style="width: 50px; height: 20px">
+                      <input class="bongthom-submit" type="submit" value="&gt;">
+                    </form>
+                  </td>
+                </tr>
+
+                <!-- Data table -->
+                <tbody id="data_table"></tbody>
+                <!-- Data table -->
+
+                <!-- Facebook -->
+                <tr>
+                  <td class="facebook">
+                    <div class="facebook-data">
+                      <img src="images/facebook.jpg" alt="facebook">
+                      <a href="#">See the Bong Thom dot Com Jobs on<br><span
+                          style="display: block; text-align: center">Facebook</span></a>
+                    </div>
+                  </td>
+                </tr>
+                <!-- //Facebook -->
+
+                <!-- Quick Lists -->
+                <tr>
+                  <td style="padding: 3px"></td>
+                </tr>
+                <tr>
+                  <td class="Job-Quick-Lists">
+                    Quick Lists
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding: 3px"></td>
+                </tr>
+                <!-- //Quick Lists -->
+                
+                <!-- Special schedule -->
+                <tr>
+                  <td class="special-schedule">
+                    <b>Special Schedule</b>
+                  </td>
+                </tr>
+                <tbody id="special_schedule"></tbody>
+                <!-- Special schedule -->
+                
+                <!-- Organization Type -->
+                <tr>
+                  <td style="padding: 3px"></td>
+                </tr>
+                <tr>
+                  <td class="organization-type">
+                    <b>Organization Type</b>
+                  </td>
+                </tr>
+                <tbody id="organization_type"></tbody>
+                  <td style="padding: 3px"></td>
+                </tr>
+                <tr>
+                <!-- //Organization Type -->
+                <tr>
+                  <td class="other-announcements">
+                    Other Announcements
+                  </td>
+                </tr>
+                <tbody id="other_announcements"></tbody>
+                <tr>
+                  <td style="padding: 3px"></td>
+                </tr>
+                <tr>
+                  <td class="data-table2">
+                    <a href="#" style="color: blue; font-weight: bold">All job categories…</a>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="padding: 10px"></td>
+                </tr>
+                <!-- //Organization Type -->
+
+                <!-- Other services -->
+                <tr>
+                  <td class="other-services">
+                    Other Service
+                  </td>
+                </tr>
+                <tbody id="other_services"></tbody>
+                <!-- //Other services -->
+                 
+                <tr>
+                  <td class="bongthom">
+                    <img src="images/bongthom.png" alt="bongthom">
+                  </td>
+                </tr>
+
+                <!-- RSS Files -->
+                <tr>
+                  <td style="padding: 10px"></td>
+                </tr>
+                <tr>
+                  <td class="RSS-Files">
+                    RSS Files
+                  </td>
+                </tr>
+                <tbody id="rss_files"></tbody>
+                <!-- //RSS Files -->
+                <tr>
+                  <td style="padding: 2px"></td>
+                </tr>
+                <tr>
+                  <td style="padding: 2px"></td>
+                </tr>
+                <tr>
+                  <td style="padding: 2px"></td>
+                </tr>
+
+                <!-- Click herer -->
+                <tbody id="click_here"></tbody>
+                <!-- //Click herer -->
+
+                <tr>
+                  <td style="padding: 10px"></td>
+                </tr>
+
+                <!-- Note -->
+                <tbody id="note"></tbody>
+                <!-- //Note -->
+
+              </table>
+            </td>
+            <!-- letf bar -->
+
+            <!-- Center -->
+            <td style="width: 40%; vertical-align: top; border-right: 2px dashed black;">
+              <table style="width: 100%">
+                <tr>
+                  <td class="Quick-View-Latest-Jobs">
+                    Quick View Latest Jobs<span style="
+                          font-family:
+                            &quot;Times New Roman&quot;, Times, serif;
+                          font-weight: normal;
+                          font-size: 12px;
+                        ">(<img src="images/new.gif" alt="New" style="height: 14px;
+                          ">= New )</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="Search-Job-Title">
+                    <form action="#" method="get" style="display:inline;"><span style="font-weight: bold">Search Job
+                        Title</span>
+                      <input type="text" name="job_title" style="width: 100px; height: 20px">
+                      <input class="bongthom-submit" type="submit" value="&gt;">
+                    </form>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="job-table">
+                    <table style="width: 100%">
+                      <tr>
+                        <td class="job-data">
+                          <ul id="job-list"></ul>
+                          <p>Quick view all active jobs</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <!-- //Center -->
+
+            <!-- Right bar -->
+            <td style="width: 40%; vertical-align: top; padding: 0">
+              <table style="width: 100%">
+                <tr>
+                  <td class="Quick-View-Latest-Jobs">
+                    Quick View Latest Classifieds
+                  </td>
+                </tr>
+                <tr>
+                  <td class="Search-Job-Title">
+                    <form action="#" method="get" style="display:inline;"><span style="font-weight: bold">Search
+                        Classifieds Title
+                      </span>
+                      <input type="text" name="classified_title" style="width: 100px; height: 20px">
+                      <input class="bongthom-submit" type="submit" value="&gt;">
+                    </form>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="Search-data">
+                    <table style="width: 100%">
+                      <tr>
+                        <td class="Search-data">
+                          <ul id="classified-list"></ul>
+                          <p>Quick View all classified ads</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+            <!-- //right bar -->
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <!-- //conten table -->
+
+  <!-- Border of footer -->
+  <hr style="height:4px; width:50%;">
+  <!-- //Border of footer -->
+
+  <!-- Footer -->
+  <footer>
+    <p style="text-align: center;">
+      <span><a href="#">[Contact us]</a></span>&nbsp;&nbsp;&nbsp;
+
+      <span><a href="#">[Terms and conditions]</a></span>&nbsp;&nbsp;&nbsp;
+
+      <span><a href="#">[Corporate members]</a></span>
+    </p>
+    <p style="text-align: center; font-family: Arial, sans-serif; margin-top: 20px; font-size: 12px;">
+      Copyright &copy; 2000 - 2015. Krawma Co.
+    </p>
+  </footer>
+  <!-- //Footer -->
+
+
+  
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

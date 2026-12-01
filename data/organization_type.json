@@ -1,0 +1,13 @@
+[
+  { "text" : "Bar / Restaurant", "count" : 15 },
+  { "text" : "Embassy", "count" : 1 },
+  { "text" : "Government", "count" : 2 },
+  { "text" : "Govt. + NGO Project", "count" : 2 },
+  { "text" : "Individual Person", "count" : 1 },
+  { "text" : "International Org.", "count" : 78 },
+  { "text" : "NGO", "count" : 76 },
+  { "text" : "Other Small Company", "count" : 1 },
+  { "text" : "Private Organization", "count" : 307 },
+  { "text" : "Real Estate Agent", "count" : 2 },
+  { "text" : "School / University", "count" : 15 }
+]
